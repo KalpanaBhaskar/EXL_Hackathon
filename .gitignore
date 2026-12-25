@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.local.env
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Runtime generated data (keep git-tracked fixtures/gold_set/docs separate)
+data/policy_benchmark.db
+data/policy_benchmark.db-*
+data/raw_store/
+data/downloads/
+data/cache/
+data/logs/
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+!data/fixtures/**
+!validation/gold_set/**
+
+# Project documentation
+docs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
