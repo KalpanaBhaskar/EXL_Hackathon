@@ -1,0 +1,20 @@
+# Production override: externalize Postgres (RDS), object storage (S3), and secrets (Secrets Manager/Vault).
+services:
+  postgres:
+    profiles: ["disabled-in-prod"]
+  minio:
+    profiles: ["disabled-in-prod"]
+  airflow:
+    profiles: ["disabled-in-prod"]
+
+  dashboard-api:
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: ${PROD_DATABASE_URL}
+      RAW_STORAGE_BACKEND: s3
+
+  dashboard-frontend:
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: ${PROD_DATABASE_URL}
+      API_BASE_URL: ${PROD_API_BASE_URL}

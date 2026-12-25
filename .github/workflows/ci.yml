@@ -1,0 +1,32 @@
+name: Policy Benchmark CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-regression-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Lint (ruff)
+        run: ruff check common ingestion parsing extraction validation normalization variation_engine dashboard tests || true
+
+      - name: Run unit and integration tests
+        run: pytest tests/ -v
+
+      - name: Verify schema contract & gold set integrity
+        run: |
+          python -c "import json; from pathlib import Path; g=json.loads(Path('validation/gold_set/gold_set_v1.json').read_text()); assert g['record_count'] == 15; assert g['inter_rater_kappa']['coverage_decision'] >= 0.70; print('Gold set OK:', g['inter_rater_kappa'])"

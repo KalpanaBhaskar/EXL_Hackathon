@@ -1,0 +1,115 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-policy_benchmark}
+      POSTGRES_USER: ${POSTGRES_USER:-app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-app} -d ${POSTGRES_DB:-policy_benchmark}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  airflow:
+    image: apache/airflow:2.9.0
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-changeme}@postgres/${POSTGRES_DB:-policy_benchmark}
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    volumes:
+      - ./orchestration/dags:/opt/airflow/dags
+    ports: ["8080:8080"]
+    command: standalone
+
+  ingestion:
+    build:
+      context: .
+      dockerfile: ingestion/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+      RAW_STORAGE_DIR: ${RAW_STORAGE_DIR:-data/raw_store}
+    volumes: ["rawdata:/app/data"]
+
+  parsing:
+    build:
+      context: .
+      dockerfile: parsing/Dockerfile
+    depends_on: [ingestion]
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+      RAW_STORAGE_DIR: ${RAW_STORAGE_DIR:-data/raw_store}
+    volumes: ["rawdata:/app/data"]
+
+  extraction:
+    build:
+      context: .
+      dockerfile: extraction/Dockerfile
+    depends_on: [parsing]
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+      RAW_STORAGE_DIR: ${RAW_STORAGE_DIR:-data/raw_store}
+    volumes: ["rawdata:/app/data"]
+
+  validation:
+    build:
+      context: .
+      dockerfile: validation/Dockerfile
+    depends_on: [extraction]
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+
+  normalization:
+    build:
+      context: .
+      dockerfile: normalization/Dockerfile
+    depends_on: [validation]
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+
+  variation_engine:
+    build:
+      context: .
+      dockerfile: variation_engine/Dockerfile
+    depends_on: [normalization]
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+
+  dashboard-api:
+    build:
+      context: .
+      dockerfile: dashboard/api/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports: ["8000:8000"]
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+      RAW_STORAGE_DIR: ${RAW_STORAGE_DIR:-data/raw_store}
+    volumes: ["rawdata:/app/data"]
+
+  dashboard-frontend:
+    build:
+      context: .
+      dockerfile: dashboard/frontend/Dockerfile
+    depends_on: [dashboard-api]
+    ports: ["8501:8501"]
+    environment:
+      API_BASE_URL: http://dashboard-api:8000
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/policy_benchmark.db}
+    volumes: ["rawdata:/app/data"]
+
+volumes:
+  pgdata:
+  rawdata:
