@@ -1,0 +1,30 @@
+{
+  "policy_id": "UHC-ACU-001",
+  "policy_title": "Acupuncture for Chronic Low Back Pain",
+  "policy_topic": "acupuncture_clbp",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-ACU-001.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-ACU-001.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "97810",
+        "97811",
+        "97813"
+      ],
+      "icd10_diagnosis_codes": [
+        "M54.50",
+        "M54.59"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": "Up to 12 visits in 90 days; max 20 visits per year.",
+      "modifier_rules": null,
+      "bundling_notes": "97810 and 97813 cannot both be billed on the same encounter.",
+      "clinical_criteria_summary": "Covered for chronic low back pain not linked to systemic infection, fracture, or malignancy; continuation requires measurable functional improvement.",
+      "service_description": "Acupuncture services for chronic low back pain lasting 12 weeks or longer."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "policy_id": "CIGNA-MM-0051",
+  "policy_title": "Bariatric Surgery Coverage Policy",
+  "policy_topic": "bariatric_surgery",
+  "effective_date": "2026-02-01",
+  "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/CIGNA-MM-0051.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "CIGNA-MM-0051.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43775"
+      ],
+      "icd10_diagnosis_codes": [
+        "E66.01",
+        "Z68.41"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One primary surgery per lifetime.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for BMI >= 40 or BMI >= 35 with qualifying comorbidity; requires psychological clearance and 6 months of physician-directed weight loss.",
+      "service_description": "Minimally invasive gastric bypass and sleeve gastrectomy procedures."
+    }
+  }
+}

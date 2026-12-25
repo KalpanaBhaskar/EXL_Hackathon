@@ -1,0 +1,30 @@
+{
+  "policy_id": "UHC-IMG-018",
+  "policy_title": "Oncology PET/CT Imaging",
+  "policy_topic": "pet_imaging",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-IMG-018.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-IMG-018.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "78815",
+        "78816"
+      ],
+      "icd10_diagnosis_codes": [
+        "C79.51",
+        "C61",
+        "C50.919"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Limit 2 restaging scans per 12 months without peer-to-peer review.",
+      "modifier_rules": null,
+      "bundling_notes": "78816 encompasses 78815; do not report both on same session.",
+      "clinical_criteria_summary": "Covered for initial staging and restaging of confirmed malignancies when results alter treatment strategy.",
+      "service_description": "PET/CT skull base to mid-thigh and whole-body oncology staging."
+    }
+  }
+}

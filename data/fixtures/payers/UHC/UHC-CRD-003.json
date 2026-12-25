@@ -1,0 +1,30 @@
+{
+  "policy_id": "UHC-CRD-003",
+  "policy_title": "Outpatient Cardiac Rehabilitation Programs",
+  "policy_topic": "cardiac_rehab",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-CRD-003.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-CRD-003.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "93797",
+        "93798"
+      ],
+      "icd10_diagnosis_codes": [
+        "I21.9",
+        "I50.22",
+        "I25.10"
+      ],
+      "coverage_decision": "covered",
+      "prior_auth_required": false,
+      "frequency_limits": "Up to 36 sessions within 36 weeks; additional 36 sessions require medical necessity review.",
+      "modifier_rules": null,
+      "bundling_notes": "Do not report 93797 and 93798 on the same date of service.",
+      "clinical_criteria_summary": "Covered following acute MI, CABG, valve surgery, PCI, or stable chronic heart failure.",
+      "service_description": "Supervised outpatient cardiac rehabilitation with or without ECG telemetry."
+    }
+  }
+}

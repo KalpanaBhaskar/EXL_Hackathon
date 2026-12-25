@@ -1,0 +1,29 @@
+{
+  "policy_id": "ANTHEM-RAD-0061",
+  "policy_title": "PET/CT for Oncology and Bone Metastases",
+  "policy_topic": "pet_imaging",
+  "effective_date": "2025-12-01",
+  "source_url": "https://www.anthem.com/provider/policies/clinical-guidelines/ANTHEM-RAD-0061.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "ANTHEM-RAD-0061.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "78815",
+        "78816"
+      ],
+      "icd10_diagnosis_codes": [
+        "C79.51",
+        "C61"
+      ],
+      "coverage_decision": "not_covered",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "NaF-18 PET is not covered for routine surveillance of bone metastasis outside clinical trials; FDG PET requires prior authorization.",
+      "service_description": "NaF-18 PET imaging for routine bone metastasis screening."
+    }
+  }
+}

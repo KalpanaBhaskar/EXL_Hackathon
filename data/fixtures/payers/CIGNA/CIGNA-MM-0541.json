@@ -1,0 +1,29 @@
+{
+  "policy_id": "CIGNA-MM-0541",
+  "policy_title": "Somatic Genomic Profiling",
+  "policy_topic": "genetic_testing",
+  "effective_date": "2026-01-15",
+  "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/CIGNA-MM-0541.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "CIGNA-MM-0541.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "81445",
+        "81455"
+      ],
+      "icd10_diagnosis_codes": [
+        "C34.90",
+        "C18.9"
+      ],
+      "coverage_decision": "investigational",
+      "prior_auth_required": true,
+      "frequency_limits": "One per lifetime per tumor type when exception approved.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Broad panels exceeding 50 genes are considered investigational for most early-stage or non-metastatic tumors outside FDA companion diagnostics.",
+      "service_description": "Broad multi-gene somatic sequencing panels for solid tumors."
+    }
+  }
+}

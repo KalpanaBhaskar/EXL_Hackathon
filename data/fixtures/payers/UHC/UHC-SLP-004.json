@@ -1,0 +1,31 @@
+{
+  "policy_id": "UHC-SLP-004",
+  "policy_title": "Obstructive Sleep Apnea Diagnosis and Testing",
+  "policy_topic": "sleep_studies",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-SLP-004.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-SLP-004.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "95806",
+        "95810",
+        "95811",
+        "G0399"
+      ],
+      "icd10_diagnosis_codes": [
+        "G47.33",
+        "R06.83"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Maximum 1 diagnostic study per 12 months unless new clinical symptoms arise.",
+      "modifier_rules": "Modifier 52 for reduced study duration under 6 hours.",
+      "bundling_notes": "95811 bundles diagnostic polysomnography 95810 on the same night.",
+      "clinical_criteria_summary": "Home sleep testing (95806, G0399) is first-line for uncomplicated adults; attended in-lab study (95810) requires prior authorization and severe cardiopulmonary comorbidity or failed HSAT.",
+      "service_description": "Unattended home sleep apnea testing and attended in-lab polysomnography."
+    }
+  }
+}

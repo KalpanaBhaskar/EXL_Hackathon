@@ -1,0 +1,164 @@
+# Explicit allow-list configuration — single source of truth for ingestion scope (Section 16).
+# Adding a 6th payer is a config change here plus optional benchmark fixture data.
+
+defaults:
+  respect_robots_txt: true
+  default_delay_seconds: 1.0
+  max_retries: 3
+  timeout_seconds: 30
+  user_agent: "PolicyBenchmarkBot/1.0 (+https://example.org/policy-benchmark; contact=research@example.org)"
+
+topics:
+  - id: bariatric_surgery
+    display_name: "Bariatric Surgery"
+    cms_ncd_ids: ["100.1"]
+  - id: sleep_studies
+    display_name: "Sleep Studies & OSA"
+    cms_ncd_ids: ["240.4.1"]
+  - id: genetic_testing
+    display_name: "Next-Gen Sequencing / Genetic Testing"
+    cms_ncd_ids: ["90.2"]
+  - id: spinal_fusion
+    display_name: "Lumbar Spinal Procedures"
+    cms_ncd_ids: ["150.13"]
+  - id: cardiac_rehab
+    display_name: "Cardiac Rehabilitation"
+    cms_ncd_ids: ["20.10.1"]
+  - id: acupuncture_clbp
+    display_name: "Acupuncture for Chronic Low Back Pain"
+    cms_ncd_ids: ["30.3.3"]
+  - id: hyperbaric_oxygen
+    display_name: "Hyperbaric Oxygen Therapy"
+    cms_ncd_ids: ["20.29"]
+  - id: dme_pressure_beds
+    display_name: "DME Air-Fluidized Beds"
+    cms_ncd_ids: ["280.8"]
+  - id: cgm_diabetes
+    display_name: "Diabetes Supplies / Infusion & CGM"
+    cms_ncd_ids: ["40.2"]
+  - id: pet_imaging
+    display_name: "PET Imaging (Oncology)"
+    cms_ncd_ids: ["220.6.19"]
+  - id: vagus_nerve_stim
+    display_name: "Vagus Nerve Stimulation"
+    cms_ncd_ids: ["160.18"]
+  - id: mammography
+    display_name: "Screening Mammography"
+    cms_ncd_ids: ["220.4"]
+
+sources:
+  CMS_MEDICARE:
+    display_name: "CMS Medicare Coverage Database"
+    mode: live_api
+    base_url: "https://api.coverage.cms.gov"
+    robots_url: "https://www.cms.gov/robots.txt"
+    delay_seconds: 0.25
+    allowed_paths:
+      - "/v1/reports/national-coverage-ncd/"
+      - "/v1/reports/local-coverage-final-lcds/"
+      - "/v1/data/ncd"
+      - "/v1/data/lcd"
+      - "/v1/metadata/license-agreement"
+    notes: "Official public CMS Coverage API v1. NCDs are public domain; LCD/article child endpoints use Bearer license token."
+
+  UHC:
+    display_name: "UnitedHealthcare Commercial"
+    mode: benchmark_fixture_plus_live_pilot
+    base_url: "https://www.uhcprovider.com"
+    robots_url: "https://www.uhcprovider.com/robots.txt"
+    delay_seconds: 2.0
+    allowed_paths:
+      - "/en/policies-protocols/commercial-policies/"
+      - "/content/dam/provider/docs/public/policies/"
+    live_urls:
+      - policy_id: "UHC-LIVE-BAR-2026"
+        title: "Bariatric Surgery - Live Public Policy Pilot"
+        topic: "bariatric_surgery"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+      - policy_id: "UHC-LIVE-SLP-2026"
+        title: "Sleep Studies - Live Public Policy Pilot"
+        topic: "sleep_studies"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/sleep-studies.pdf"
+      - policy_id: "UHC-LIVE-NGS-2026"
+        title: "Molecular Oncology Testing - Live Public Policy Pilot"
+        topic: "genetic_testing"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/molecular-oncology-testing-for-cancer.pdf"
+      - policy_id: "UHC-LIVE-SPN-2026"
+        title: "Spinal Fusion and Decompression - Live Public Policy Pilot"
+        topic: "spinal_fusion"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/spinal-fusion-decompression.pdf"
+      - policy_id: "UHC-LIVE-HBO-2026"
+        title: "Hyperbaric and Topical Oxygen Therapy - Live Public Policy Pilot"
+        topic: "hyperbaric_oxygen"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf"
+      - policy_id: "UHC-LIVE-DME-2026"
+        title: "Beds and Mattresses - Live Public Policy Pilot"
+        topic: "dme_pressure_beds"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/beds-mattresses.pdf"
+      - policy_id: "UHC-LIVE-CGM-2026"
+        title: "Continuous Glucose Monitoring - Live Public Policy Pilot"
+        topic: "cgm_diabetes"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/continuous-glucose-monitoring-insulin-delivery-managing-diabetes.pdf"
+      - policy_id: "UHC-LIVE-MAM-2026"
+        title: "Breast Imaging - Live Public Policy Pilot"
+        topic: "mammography"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-imaging-screening-diagnosing-cancer.pdf"
+      - policy_id: "UHC-LIVE-VNS-2026"
+        title: "Vagus Nerve Stimulation - Live Public Policy Pilot"
+        topic: "vagus_nerve_stim"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf"
+      - policy_id: "UHC-LIVE-OSA-2026"
+        title: "Obstructive Sleep Apnea Treatment - Live Public Policy Pilot"
+        topic: "sleep_studies"
+        doc_format: "pdf"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/obstructive-sleep-apnea-treatment.pdf"
+    notes: "Public UHC policies. Local runs include transparently tagged fixtures plus an explicit, robots-allowed 10-document live pilot."
+
+  AETNA:
+    display_name: "Aetna Clinical Policy Bulletins"
+    mode: benchmark_fixture
+    base_url: "https://www.aetna.com"
+    robots_url: "https://www.aetna.com/robots.txt"
+    delay_seconds: 2.0
+    allowed_paths:
+      - "/cpb/medical/"
+    notes: "Public CPB index. Local runs use transparently tagged benchmark fixtures."
+
+  CIGNA:
+    display_name: "Cigna Medical Coverage Policies"
+    mode: benchmark_fixture
+    base_url: "https://static.cigna.com"
+    robots_url: "https://static.cigna.com/robots.txt"
+    delay_seconds: 2.0
+    allowed_paths:
+      - "/assets/chcp/pdf/coveragePolicies/medical/"
+    notes: "Public coverage policy PDFs. Local runs use transparently tagged benchmark fixtures."
+
+  ANTHEM:
+    display_name: "Elevance Health / Anthem Medical Policies"
+    mode: benchmark_fixture
+    base_url: "https://www.anthem.com"
+    robots_url: "https://www.anthem.com/robots.txt"
+    delay_seconds: 2.0
+    allowed_paths:
+      - "/provider/policies/clinical-guidelines/"
+    notes: "Public clinical UM guidelines. Local runs use transparently tagged benchmark fixtures."
+
+  HUMANA:
+    display_name: "Humana Medical Coverage Policies"
+    mode: benchmark_fixture
+    base_url: "https://provider.humana.com"
+    robots_url: "https://provider.humana.com/robots.txt"
+    delay_seconds: 2.0
+    allowed_paths:
+      - "/coverage-claims/medical-coverage-policies"
+    notes: "Public coverage policy directory. Local runs use transparently tagged benchmark fixtures."

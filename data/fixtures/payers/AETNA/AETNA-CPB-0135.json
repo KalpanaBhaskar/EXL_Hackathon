@@ -1,0 +1,29 @@
+{
+  "policy_id": "AETNA-CPB-0135",
+  "policy_title": "Acupuncture Therapy",
+  "policy_topic": "acupuncture_clbp",
+  "effective_date": "2025-11-01",
+  "source_url": "https://www.aetna.com/cpb/medical/AETNA-CPB-0135.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "AETNA-CPB-0135.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "97810",
+        "97811",
+        "97813"
+      ],
+      "icd10_diagnosis_codes": [
+        "M54.50"
+      ],
+      "coverage_decision": "not_covered",
+      "prior_auth_required": false,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Excluded as a standard medical benefit under non-rider commercial plans regardless of duration of symptoms.",
+      "service_description": "Manual and electrical stimulation acupuncture for chronic back pain."
+    }
+  }
+}

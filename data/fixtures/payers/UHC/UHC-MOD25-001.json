@@ -1,0 +1,30 @@
+{
+  "policy_id": "UHC-MOD25-001",
+  "policy_title": "Significant, Separately Identifiable E&M (Modifier 25)",
+  "policy_topic": "modifier_25",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-MOD25-001.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-MOD25-001.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "99213",
+        "99214",
+        "20610"
+      ],
+      "icd10_diagnosis_codes": [
+        "M17.11",
+        "M25.561"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": null,
+      "modifier_rules": "Modifier 25 required on E&M code 99213 or 99214.",
+      "bundling_notes": "Unmodified E&M billed same day as 20610 is denied as bundled.",
+      "clinical_criteria_summary": "Separately payable only when medical record demonstrates a distinct evaluation above and beyond the usual pre-service work of the procedure.",
+      "service_description": "Outpatient E&M billed on the same day as minor joint injection using Modifier 25."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "policy_id": "UHC-PREV-001",
+  "policy_title": "Preventive Breast Cancer Screening",
+  "policy_topic": "mammography",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-PREV-001.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-PREV-001.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "77067",
+        "77063"
+      ],
+      "icd10_diagnosis_codes": [
+        "Z12.31"
+      ],
+      "coverage_decision": "covered",
+      "prior_auth_required": false,
+      "frequency_limits": "Once every 12 months.",
+      "modifier_rules": null,
+      "bundling_notes": "77063 is an add-on code billed only with primary mammography 77067.",
+      "clinical_criteria_summary": "Covered unconditionally as preventive care for average-risk women aged 40 and older with zero cost share.",
+      "service_description": "Bilateral screening mammography with optional digital breast tomosynthesis."
+    }
+  }
+}

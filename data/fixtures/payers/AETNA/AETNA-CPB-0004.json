@@ -1,0 +1,32 @@
+{
+  "policy_id": "AETNA-CPB-0004",
+  "policy_title": "Obstructive Sleep Apnea in Adults",
+  "policy_topic": "sleep_studies",
+  "effective_date": "2025-12-01",
+  "source_url": "https://www.aetna.com/cpb/medical/AETNA-CPB-0004.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "AETNA-CPB-0004.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "95806",
+        "95810",
+        "95811",
+        "E0601"
+      ],
+      "icd10_diagnosis_codes": [
+        "G47.33",
+        "R06.83",
+        "G47.30"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One diagnostic study per year.",
+      "modifier_rules": null,
+      "bundling_notes": "Do not bill 95810 and 95806 on the same date of service.",
+      "clinical_criteria_summary": "Home testing preferred for moderate-to-high pretest probability; in-lab PSG permitted with neuromuscular disease, heart failure, or chronic opioid use.",
+      "service_description": "Diagnostic sleep testing and CPAP initiation for suspected OSA."
+    }
+  }
+}

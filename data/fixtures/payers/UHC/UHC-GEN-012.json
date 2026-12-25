@@ -1,0 +1,30 @@
+{
+  "policy_id": "UHC-GEN-012",
+  "policy_title": "Comprehensive Genomic Profiling for Solid Tumors",
+  "policy_topic": "genetic_testing",
+  "effective_date": "2026-02-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-GEN-012.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-GEN-012.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "81445",
+        "81455"
+      ],
+      "icd10_diagnosis_codes": [
+        "C34.90",
+        "C50.919",
+        "C18.9"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Once per primary tumor diagnosis unless progression requires repeat biopsy.",
+      "modifier_rules": null,
+      "bundling_notes": "81455 includes 81445; do not report both panels on the same specimen.",
+      "clinical_criteria_summary": "Covered once for recurrent, metastatic, or stage III/IV solid tumors when FDA-approved companion diagnostic therapy decisions depend on results.",
+      "service_description": "Targeted next-generation sequencing tumor panels (5-50 and 51+ genes)."
+    }
+  }
+}

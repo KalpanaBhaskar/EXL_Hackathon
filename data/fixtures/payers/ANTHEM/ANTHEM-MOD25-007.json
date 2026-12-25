@@ -1,0 +1,30 @@
+{
+  "policy_id": "ANTHEM-MOD25-007",
+  "policy_title": "Evaluation and Management with Modifier 25",
+  "policy_topic": "modifier_25",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.anthem.com/provider/policies/clinical-guidelines/ANTHEM-MOD25-007.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "ANTHEM-MOD25-007.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "99213",
+        "99214",
+        "20610"
+      ],
+      "icd10_diagnosis_codes": [
+        "M17.11",
+        "M25.561"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": null,
+      "modifier_rules": "Modifier 25 required; separate diagnosis strongly recommended.",
+      "bundling_notes": "Subject to NCCI PTP edit 20610/99213-99214.",
+      "clinical_criteria_summary": "Separate payment allowed at 50 percent reduction unless unrelated ICD-10 diagnosis is documented.",
+      "service_description": "Outpatient office visit appended with Modifier 25 on procedure day."
+    }
+  }
+}

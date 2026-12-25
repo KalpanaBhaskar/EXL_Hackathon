@@ -1,0 +1,29 @@
+{
+  "policy_id": "CIGNA-MM-0089",
+  "policy_title": "Cardiac Rehabilitation Outpatient Services",
+  "policy_topic": "cardiac_rehab",
+  "effective_date": "2025-12-15",
+  "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/CIGNA-MM-0089.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "CIGNA-MM-0089.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "93797",
+        "93798"
+      ],
+      "icd10_diagnosis_codes": [
+        "I21.9",
+        "I50.22"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Maximum 36 sessions per qualifying cardiac event.",
+      "modifier_rules": null,
+      "bundling_notes": "93798 bundles 93797 when billed same encounter.",
+      "clinical_criteria_summary": "Covered with physician referral within 12 months of qualifying cardiac event; prior authorization required beyond 18 sessions.",
+      "service_description": "Phase II outpatient monitored cardiac rehabilitation."
+    }
+  }
+}

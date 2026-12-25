@@ -1,0 +1,30 @@
+{
+  "policy_id": "CIGNA-MM-0490",
+  "policy_title": "Continuous Glucose Monitoring Systems",
+  "policy_topic": "cgm_diabetes",
+  "effective_date": "2026-02-01",
+  "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/CIGNA-MM-0490.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "CIGNA-MM-0490.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "E2103",
+        "A4239"
+      ],
+      "icd10_diagnosis_codes": [
+        "E10.9",
+        "E11.65",
+        "E11.9"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Receiver replacement every 3 years.",
+      "modifier_rules": "Modifier KX optional.",
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for type 1 or insulin-dependent type 2 diabetes with documented endocrinologist evaluation within 6 months.",
+      "service_description": "Real-time CGM equipment and recurring supply kits."
+    }
+  }
+}

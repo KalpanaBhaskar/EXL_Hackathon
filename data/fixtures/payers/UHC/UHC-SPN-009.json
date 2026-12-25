@@ -1,0 +1,31 @@
+{
+  "policy_id": "UHC-SPN-009",
+  "policy_title": "Lumbar Spinal Fusion and Decompression",
+  "policy_topic": "spinal_fusion",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-SPN-009.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-SPN-009.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "22612",
+        "22630",
+        "22558"
+      ],
+      "icd10_diagnosis_codes": [
+        "M48.061",
+        "M51.16",
+        "M43.16"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": "Modifier 59 only for anatomically distinct spinal levels.",
+      "bundling_notes": "22630 and 22612 require distinct interbody/posterolateral documentation.",
+      "clinical_criteria_summary": "Covered after 12 weeks of failed conservative therapy including physical therapy and NSAIDs, with imaging-confirmed spondylolisthesis or instability.",
+      "service_description": "Single-level lumbar spinal fusion and posterior/anterior arthrodesis."
+    }
+  }
+}

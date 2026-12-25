@@ -1,0 +1,29 @@
+{
+  "policy_id": "AETNA-CPB-0743",
+  "policy_title": "Spinal Surgery: Laminectomy and Fusion",
+  "policy_topic": "spinal_fusion",
+  "effective_date": "2025-10-15",
+  "source_url": "https://www.aetna.com/cpb/medical/AETNA-CPB-0743.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "AETNA-CPB-0743.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "22612",
+        "22630"
+      ],
+      "icd10_diagnosis_codes": [
+        "M48.061",
+        "M43.16"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered after 6 weeks of conservative care with correlative MRI instability or severe neurogenic claudication.",
+      "service_description": "Lumbar arthrodesis and spinal stabilization procedures."
+    }
+  }
+}

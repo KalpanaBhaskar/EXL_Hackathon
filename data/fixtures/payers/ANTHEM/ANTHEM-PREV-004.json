@@ -1,0 +1,28 @@
+{
+  "policy_id": "ANTHEM-PREV-004",
+  "policy_title": "Screening Mammography and Tomosynthesis",
+  "policy_topic": "mammography",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.anthem.com/provider/policies/clinical-guidelines/ANTHEM-PREV-004.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "ANTHEM-PREV-004.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "77067",
+        "77063"
+      ],
+      "icd10_diagnosis_codes": [
+        "Z12.31"
+      ],
+      "coverage_decision": "covered",
+      "prior_auth_required": false,
+      "frequency_limits": "One per 12-month period.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered annually for women age 40 and over; earlier for high-risk BRCA mutation carriers.",
+      "service_description": "Preventive bilateral digital screening mammography."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "policy_id": "AETNA-CPB-0191",
+  "policy_title": "Vagus Nerve Stimulation (VNS)",
+  "policy_topic": "vagus_nerve_stim",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.aetna.com/cpb/medical/AETNA-CPB-0191.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "AETNA-CPB-0191.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "64568"
+      ],
+      "icd10_diagnosis_codes": [
+        "G40.919",
+        "F33.2"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for medically refractory epilepsy after failed trial of at least two antiseizure drugs; treatment-resistant depression remains investigational.",
+      "service_description": "Surgical implantation of vagus nerve stimulator generator and lead."
+    }
+  }
+}

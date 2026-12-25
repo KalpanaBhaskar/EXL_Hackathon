@@ -1,0 +1,32 @@
+{
+  "policy_id": "AETNA-CPB-0157",
+  "policy_title": "Obesity Surgery Clinical Policy Bulletin",
+  "policy_topic": "bariatric_surgery",
+  "effective_date": "2025-11-15",
+  "source_url": "https://www.aetna.com/cpb/medical/AETNA-CPB-0157.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "AETNA-CPB-0157.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43775",
+        "43770"
+      ],
+      "icd10_diagnosis_codes": [
+        "E66.01",
+        "Z68.41",
+        "Z68.35",
+        "E11.9"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One primary procedure per lifetime; revision allowed only for documented failure or complication.",
+      "modifier_rules": null,
+      "bundling_notes": "Mutually exclusive bariatric procedures billed once per operative session.",
+      "clinical_criteria_summary": "Covered for BMI >= 40, or BMI >= 35 with severe comorbidity such as type 2 diabetes or OSA, plus 3 months of multidisciplinary nutrition counseling.",
+      "service_description": "Surgical weight-reduction interventions including bypass, sleeve, and banding."
+    }
+  }
+}

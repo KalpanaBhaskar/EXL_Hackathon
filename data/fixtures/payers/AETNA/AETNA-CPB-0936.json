@@ -1,0 +1,30 @@
+{
+  "policy_id": "AETNA-CPB-0936",
+  "policy_title": "Next-Generation Sequencing for Oncology",
+  "policy_topic": "genetic_testing",
+  "effective_date": "2025-11-01",
+  "source_url": "https://www.aetna.com/cpb/medical/AETNA-CPB-0936.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "AETNA-CPB-0936.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "81445",
+        "81455",
+        "81162"
+      ],
+      "icd10_diagnosis_codes": [
+        "C34.90",
+        "C50.919"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One test per malignancy.",
+      "modifier_rules": null,
+      "bundling_notes": "Small panels are bundled when billed with comprehensive 51+ gene panels.",
+      "clinical_criteria_summary": "Covered for advanced stage IV solid tumors where actionable mutations guide systemic therapy selection; early-stage broad panels are investigational.",
+      "service_description": "Oncology somatic NGS panels and hereditary BRCA1/2 testing."
+    }
+  }
+}

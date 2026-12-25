@@ -1,0 +1,29 @@
+{
+  "policy_id": "HUM-ACU-006",
+  "policy_title": "Acupuncture Services",
+  "policy_topic": "acupuncture_clbp",
+  "effective_date": "2026-01-01",
+  "source_url": "https://provider.humana.com/coverage-claims/medical-coverage-policies/HUM-ACU-006.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "HUM-ACU-006.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "97810",
+        "97813"
+      ],
+      "icd10_diagnosis_codes": [
+        "M54.50",
+        "M54.59"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Up to 12 visits in 90 days, maximum 20 per calendar year.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for pain persisting >= 12 weeks when provided by licensed practitioner; prior authorization required after visit 8.",
+      "service_description": "Acupuncture for persistent mechanical low back pain."
+    }
+  }
+}

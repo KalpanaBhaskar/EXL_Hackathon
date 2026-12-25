@@ -1,0 +1,29 @@
+{
+  "policy_id": "ANTHEM-MED-0042",
+  "policy_title": "Hyperbaric Oxygen Therapy",
+  "policy_topic": "hyperbaric_oxygen",
+  "effective_date": "2025-10-01",
+  "source_url": "https://www.anthem.com/provider/policies/clinical-guidelines/ANTHEM-MED-0042.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "ANTHEM-MED-0042.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "99183",
+        "G0277"
+      ],
+      "icd10_diagnosis_codes": [
+        "L97.519",
+        "E11.621"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Max 30 sessions without new physician review.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for FDA/CMS-recognized wound and tissue ischemia indications after documented failed conventional therapy.",
+      "service_description": "Systemic hyperbaric oxygen chamber therapy."
+    }
+  }
+}

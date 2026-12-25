@@ -1,0 +1,371 @@
+{
+  "version": "v1.0",
+  "frozen_date": "2026-12-25",
+  "record_count": 15,
+  "inter_rater_kappa": {
+    "coverage_decision": 0.7692,
+    "prior_auth_required": 0.8421
+  },
+  "adjudication_log": [
+    {
+      "policy_id": "CIGNA-MM-0541",
+      "field": "coverage_decision",
+      "labeler_a": "investigational",
+      "labeler_b": "covered_with_criteria",
+      "adjudicated_value": "investigational",
+      "rationale": "Primary broad 51+ gene NGS panel is explicitly designated investigational outside narrow FDA companion diagnostics."
+    },
+    {
+      "policy_id": "AETNA-CPB-0070",
+      "field": "prior_auth_required",
+      "labeler_a": false,
+      "labeler_b": true,
+      "adjudicated_value": false,
+      "rationale": "PA is explicitly waived for preferred in-network DME suppliers; adjudicated to false per Guidelines v1.0."
+    }
+  ],
+  "records": [
+    {
+      "policy_id": "UHC-BAR-001",
+      "payer": "UHC",
+      "policy_topic": "bariatric_surgery",
+      "policy_title": "Bariatric Surgery (Commercial)",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43645",
+        "43775"
+      ],
+      "icd10_diagnosis_codes": [
+        "E66.01",
+        "Z68.35",
+        "Z68.41"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One primary bariatric procedure per lifetime unless documented mechanical complication.",
+      "modifier_rules": null,
+      "bundling_notes": "Do not bill 43644 and 43775 on the same encounter.",
+      "service_description": "Laparoscopic gastric bypass and sleeve gastrectomy for severe obesity.",
+      "clinical_criteria_summary": "Covered for adults with BMI >= 40 or BMI >= 35 with serious comorbidity after 6 months of supervised medical weight management and behavioral evaluation."
+    },
+    {
+      "policy_id": "AETNA-CPB-0157",
+      "payer": "AETNA",
+      "policy_topic": "bariatric_surgery",
+      "policy_title": "Obesity Surgery Clinical Policy Bulletin",
+      "effective_date": "2025-11-15",
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43770",
+        "43775"
+      ],
+      "icd10_diagnosis_codes": [
+        "E11.9",
+        "E66.01",
+        "Z68.35",
+        "Z68.41"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One primary procedure per lifetime; revision allowed only for documented failure or complication.",
+      "modifier_rules": null,
+      "bundling_notes": "Mutually exclusive bariatric procedures billed once per operative session.",
+      "service_description": "Surgical weight-reduction interventions including bypass, sleeve, and banding.",
+      "clinical_criteria_summary": "Covered for BMI >= 40, or BMI >= 35 with severe comorbidity such as type 2 diabetes or OSA, plus 3 months of multidisciplinary nutrition counseling."
+    },
+    {
+      "policy_id": "HUM-BAR-002",
+      "payer": "HUMANA",
+      "policy_topic": "bariatric_surgery",
+      "policy_title": "Surgical Treatment of Obesity",
+      "effective_date": "2026-01-15",
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43775"
+      ],
+      "icd10_diagnosis_codes": [
+        "E66.01",
+        "Z68.41"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": "One primary procedure per 10 years.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "service_description": "Laparoscopic bypass and sleeve procedures for morbid obesity.",
+      "clinical_criteria_summary": "Covered for BMI >= 35 with comorbidity or BMI >= 40 with documented lifestyle intervention; no pre-certification required for in-network accredited centers."
+    },
+    {
+      "policy_id": "UHC-SLP-004",
+      "payer": "UHC",
+      "policy_topic": "sleep_studies",
+      "policy_title": "Obstructive Sleep Apnea Diagnosis and Testing",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "95806",
+        "95810",
+        "95811",
+        "G0399"
+      ],
+      "icd10_diagnosis_codes": [
+        "G47.33",
+        "R06.83"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Maximum 1 diagnostic study per 12 months unless new clinical symptoms arise.",
+      "modifier_rules": "Modifier 52 for reduced study duration under 6 hours.",
+      "bundling_notes": "95811 bundles diagnostic polysomnography 95810 on the same night.",
+      "service_description": "Unattended home sleep apnea testing and attended in-lab polysomnography.",
+      "clinical_criteria_summary": "Home sleep testing (95806, G0399) is first-line for uncomplicated adults; attended in-lab study (95810) requires prior authorization and severe cardiopulmonary comorbidity or failed HSAT."
+    },
+    {
+      "policy_id": "ANTHEM-CG-MED-05",
+      "payer": "ANTHEM",
+      "policy_topic": "sleep_studies",
+      "policy_title": "Sleep Studies and Polysomnography",
+      "effective_date": "2025-09-01",
+      "cpt_hcpcs_codes": [
+        "95806",
+        "95810",
+        "95811"
+      ],
+      "icd10_diagnosis_codes": [
+        "G47.33",
+        "R06.83"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": "Two sleep studies per calendar year including titration.",
+      "modifier_rules": "Modifier TC/26 when technical and professional components are split.",
+      "bundling_notes": "Split-night titration bundles diagnostic phase.",
+      "service_description": "Outpatient sleep disorder diagnostic testing.",
+      "clinical_criteria_summary": "Covered for suspected OSA with documented Epworth Sleepiness Scale and physician face-to-face evaluation; no prior authorization required."
+    },
+    {
+      "policy_id": "UHC-GEN-012",
+      "payer": "UHC",
+      "policy_topic": "genetic_testing",
+      "policy_title": "Comprehensive Genomic Profiling for Solid Tumors",
+      "effective_date": "2026-02-01",
+      "cpt_hcpcs_codes": [
+        "81445",
+        "81455"
+      ],
+      "icd10_diagnosis_codes": [
+        "C18.9",
+        "C34.90",
+        "C50.919"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Once per primary tumor diagnosis unless progression requires repeat biopsy.",
+      "modifier_rules": null,
+      "bundling_notes": "81455 includes 81445; do not report both panels on the same specimen.",
+      "service_description": "Targeted next-generation sequencing tumor panels (5-50 and 51+ genes).",
+      "clinical_criteria_summary": "Covered once for recurrent, metastatic, or stage III/IV solid tumors when FDA-approved companion diagnostic therapy decisions depend on results."
+    },
+    {
+      "policy_id": "CIGNA-MM-0541",
+      "payer": "CIGNA",
+      "policy_topic": "genetic_testing",
+      "policy_title": "Somatic Genomic Profiling",
+      "effective_date": "2026-01-15",
+      "cpt_hcpcs_codes": [
+        "81445",
+        "81455"
+      ],
+      "icd10_diagnosis_codes": [
+        "C18.9",
+        "C34.90"
+      ],
+      "coverage_decision": "investigational",
+      "prior_auth_required": true,
+      "frequency_limits": "One per lifetime per tumor type when exception approved.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "service_description": "Broad multi-gene somatic sequencing panels for solid tumors.",
+      "clinical_criteria_summary": "Broad panels exceeding 50 genes are considered investigational for most early-stage or non-metastatic tumors outside FDA companion diagnostics."
+    },
+    {
+      "policy_id": "UHC-SPN-009",
+      "payer": "UHC",
+      "policy_topic": "spinal_fusion",
+      "policy_title": "Lumbar Spinal Fusion and Decompression",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "22558",
+        "22612",
+        "22630"
+      ],
+      "icd10_diagnosis_codes": [
+        "M43.16",
+        "M48.061",
+        "M51.16"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": "Modifier 59 only for anatomically distinct spinal levels.",
+      "bundling_notes": "22630 and 22612 require distinct interbody/posterolateral documentation.",
+      "service_description": "Single-level lumbar spinal fusion and posterior/anterior arthrodesis.",
+      "clinical_criteria_summary": "Covered after 12 weeks of failed conservative therapy including physical therapy and NSAIDs, with imaging-confirmed spondylolisthesis or instability."
+    },
+    {
+      "policy_id": "HUM-SPN-014",
+      "payer": "HUMANA",
+      "policy_topic": "spinal_fusion",
+      "policy_title": "Lumbar Interbody Fusion",
+      "effective_date": "2025-12-01",
+      "cpt_hcpcs_codes": [
+        "22558",
+        "22612",
+        "22630"
+      ],
+      "icd10_diagnosis_codes": [
+        "M48.061"
+      ],
+      "coverage_decision": "not_covered",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "service_description": "Lumbar spinal fusion solely for axial discogenic low back pain.",
+      "clinical_criteria_summary": "Not covered when performed solely for uncomplicated axial degenerative disc disease without radiographic instability or neurologic deficit."
+    },
+    {
+      "policy_id": "CIGNA-MM-0089",
+      "payer": "CIGNA",
+      "policy_topic": "cardiac_rehab",
+      "policy_title": "Cardiac Rehabilitation Outpatient Services",
+      "effective_date": "2025-12-15",
+      "cpt_hcpcs_codes": [
+        "93797",
+        "93798"
+      ],
+      "icd10_diagnosis_codes": [
+        "I21.9",
+        "I50.22"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Maximum 36 sessions per qualifying cardiac event.",
+      "modifier_rules": null,
+      "bundling_notes": "93798 bundles 93797 when billed same encounter.",
+      "service_description": "Phase II outpatient monitored cardiac rehabilitation.",
+      "clinical_criteria_summary": "Covered with physician referral within 12 months of qualifying cardiac event; prior authorization required beyond 18 sessions."
+    },
+    {
+      "policy_id": "AETNA-CPB-0135",
+      "payer": "AETNA",
+      "policy_topic": "acupuncture_clbp",
+      "policy_title": "Acupuncture Therapy",
+      "effective_date": "2025-11-01",
+      "cpt_hcpcs_codes": [
+        "97810",
+        "97811",
+        "97813"
+      ],
+      "icd10_diagnosis_codes": [
+        "M54.50"
+      ],
+      "coverage_decision": "not_covered",
+      "prior_auth_required": false,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "service_description": "Manual and electrical stimulation acupuncture for chronic back pain.",
+      "clinical_criteria_summary": "Excluded as a standard medical benefit under non-rider commercial plans regardless of duration of symptoms."
+    },
+    {
+      "policy_id": "CIGNA-MM-0059",
+      "payer": "CIGNA",
+      "policy_topic": "hyperbaric_oxygen",
+      "policy_title": "Hyperbaric Oxygen Therapy (HBOT)",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "99183",
+        "G0277"
+      ],
+      "icd10_diagnosis_codes": [
+        "E11.621",
+        "L97.519",
+        "M86.679"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Re-evaluate every 30 days; typically capped at 40 sessions.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "service_description": "Full-body chamber hyperbaric oxygen supervision and treatment.",
+      "clinical_criteria_summary": "Covered for Wagner grade 3+ diabetic foot ulcers unresponsive to 30 days of standard wound care, chronic refractory osteomyelitis, and carbon monoxide poisoning."
+    },
+    {
+      "policy_id": "UHC-DME-021",
+      "payer": "UHC",
+      "policy_topic": "dme_pressure_beds",
+      "policy_title": "Support Surfaces and Air-Fluidized Beds",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "E0194"
+      ],
+      "icd10_diagnosis_codes": [
+        "L89.153",
+        "L89.154"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Monthly re-certification required.",
+      "modifier_rules": "Modifier RR for DME rental.",
+      "bundling_notes": null,
+      "service_description": "Home rental of air-fluidized bead pressure-relieving bed.",
+      "clinical_criteria_summary": "Covered for stage 3 or 4 pressure ulcers when patient is bedbound and failed Group 2 support surface plus caregiver training."
+    },
+    {
+      "policy_id": "AETNA-CPB-0070",
+      "payer": "AETNA",
+      "policy_topic": "cgm_diabetes",
+      "policy_title": "Continuous Glucose Monitors and Home Blood Glucose",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "A4239",
+        "E2103"
+      ],
+      "icd10_diagnosis_codes": [
+        "E10.9",
+        "E11.65"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": "1 receiver per 3 years; monthly supply allowance A4239.",
+      "modifier_rules": "Modifier KX when medical necessity documentation is on file.",
+      "bundling_notes": null,
+      "service_description": "Non-adjunctive CGM receivers and monthly disposable sensor supplies.",
+      "clinical_criteria_summary": "Covered for insulin-treated diabetes or recurrent problematic hypoglycemia; prior authorization waived for preferred in-network DME suppliers."
+    },
+    {
+      "policy_id": "UHC-MOD25-001",
+      "payer": "UHC",
+      "policy_topic": "modifier_25",
+      "policy_title": "Significant, Separately Identifiable E&M (Modifier 25)",
+      "effective_date": "2026-01-01",
+      "cpt_hcpcs_codes": [
+        "20610",
+        "99213",
+        "99214"
+      ],
+      "icd10_diagnosis_codes": [
+        "M17.11",
+        "M25.561"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": null,
+      "modifier_rules": "Modifier 25 required on E&M code 99213 or 99214.",
+      "bundling_notes": "Unmodified E&M billed same day as 20610 is denied as bundled.",
+      "service_description": "Outpatient E&M billed on the same day as minor joint injection using Modifier 25.",
+      "clinical_criteria_summary": "Separately payable only when medical record demonstrates a distinct evaluation above and beyond the usual pre-service work of the procedure."
+    }
+  ]
+}

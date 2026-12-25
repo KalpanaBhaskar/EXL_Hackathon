@@ -1,0 +1,27 @@
+{
+  "policy_id": "HUM-NEU-008",
+  "policy_title": "Vagus Nerve Stimulation Therapy",
+  "policy_topic": "vagus_nerve_stim",
+  "effective_date": "2025-10-01",
+  "source_url": "https://provider.humana.com/coverage-claims/medical-coverage-policies/HUM-NEU-008.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "HUM-NEU-008.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "64568"
+      ],
+      "icd10_diagnosis_codes": [
+        "G40.919"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered solely for drug-resistant focal epilepsy in patients not candidates for resective surgery.",
+      "service_description": "Implantable vagus nerve stimulation for refractory seizures."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "policy_id": "ANTHEM-CG-REH-02",
+  "policy_title": "Cardiac Rehabilitation Services",
+  "policy_topic": "cardiac_rehab",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.anthem.com/provider/policies/clinical-guidelines/ANTHEM-CG-REH-02.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "ANTHEM-CG-REH-02.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "93797",
+        "93798"
+      ],
+      "icd10_diagnosis_codes": [
+        "I21.9",
+        "I25.10"
+      ],
+      "coverage_decision": "covered",
+      "prior_auth_required": false,
+      "frequency_limits": "Up to 36 sessions per qualifying event.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for qualifying cardiovascular diagnoses per AHA/ACC standards without prior authorization.",
+      "service_description": "Structured outpatient cardiac rehabilitation exercise and education."
+    }
+  }
+}

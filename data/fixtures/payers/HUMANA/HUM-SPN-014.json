@@ -1,0 +1,29 @@
+{
+  "policy_id": "HUM-SPN-014",
+  "policy_title": "Lumbar Interbody Fusion",
+  "policy_topic": "spinal_fusion",
+  "effective_date": "2025-12-01",
+  "source_url": "https://provider.humana.com/coverage-claims/medical-coverage-policies/HUM-SPN-014.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "HUM-SPN-014.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "22612",
+        "22630",
+        "22558"
+      ],
+      "icd10_diagnosis_codes": [
+        "M48.061"
+      ],
+      "coverage_decision": "not_covered",
+      "prior_auth_required": true,
+      "frequency_limits": null,
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Not covered when performed solely for uncomplicated axial degenerative disc disease without radiographic instability or neurologic deficit.",
+      "service_description": "Lumbar spinal fusion solely for axial discogenic low back pain."
+    }
+  }
+}

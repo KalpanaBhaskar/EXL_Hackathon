@@ -1,0 +1,28 @@
+{
+  "policy_id": "UHC-DME-021",
+  "policy_title": "Support Surfaces and Air-Fluidized Beds",
+  "policy_topic": "dme_pressure_beds",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-DME-021.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-DME-021.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "E0194"
+      ],
+      "icd10_diagnosis_codes": [
+        "L89.153",
+        "L89.154"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Monthly re-certification required.",
+      "modifier_rules": "Modifier RR for DME rental.",
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for stage 3 or 4 pressure ulcers when patient is bedbound and failed Group 2 support surface plus caregiver training.",
+      "service_description": "Home rental of air-fluidized bead pressure-relieving bed."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "policy_id": "HUM-BAR-002",
+  "policy_title": "Surgical Treatment of Obesity",
+  "policy_topic": "bariatric_surgery",
+  "effective_date": "2026-01-15",
+  "source_url": "https://provider.humana.com/coverage-claims/medical-coverage-policies/HUM-BAR-002.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "HUM-BAR-002.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43775"
+      ],
+      "icd10_diagnosis_codes": [
+        "E66.01",
+        "Z68.41"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": false,
+      "frequency_limits": "One primary procedure per 10 years.",
+      "modifier_rules": null,
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Covered for BMI >= 35 with comorbidity or BMI >= 40 with documented lifestyle intervention; no pre-certification required for in-network accredited centers.",
+      "service_description": "Laparoscopic bypass and sleeve procedures for morbid obesity."
+    }
+  }
+}

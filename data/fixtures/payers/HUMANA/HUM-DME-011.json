@@ -1,0 +1,27 @@
+{
+  "policy_id": "HUM-DME-011",
+  "policy_title": "Air-Fluidized Bed Coverage",
+  "policy_topic": "dme_pressure_beds",
+  "effective_date": "2025-11-01",
+  "source_url": "https://provider.humana.com/coverage-claims/medical-coverage-policies/HUM-DME-011.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "HUM-DME-011.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "E0194"
+      ],
+      "icd10_diagnosis_codes": [
+        "L89.154"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "Reviewed every 30 days.",
+      "modifier_rules": "Modifier RR required.",
+      "bundling_notes": null,
+      "clinical_criteria_summary": "Restricted to stage 4 pressure injuries with documented monthly wound measurements and wound care specialist order.",
+      "service_description": "Air-fluidized bed rental for severe non-healing pressure injuries."
+    }
+  }
+}

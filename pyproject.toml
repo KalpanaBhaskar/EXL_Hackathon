@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policy-benchmark"
+version = "0.1.0"
+description = "Systematic US Payer Policy Benchmarking Pipeline with CMS baseline, ICD-10-CM FY2026, Gemini Flash extraction, traceability, and deterministic variation scoring."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "sqlalchemy>=2.0",
+    "httpx>=0.27",
+    "requests>=2.31",
+    "pyyaml>=6.0",
+    "jsonschema>=4.22",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+    "lxml>=5.2",
+    "pymupdf>=1.24",
+    "pdfplumber>=0.11",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "google-genai>=1.0",
+    "fastapi>=0.111",
+    "uvicorn>=0.30",
+    "streamlit>=1.36",
+    "rich>=13.7",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+postgres = ["psycopg2-binary>=2.9"]
+ocr = ["pytesseract>=0.3.10", "pillow>=10.3"]
+dev = ["pytest>=8.2", "pytest-cov>=5.0", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["common*", "ingestion*", "parsing*", "extraction*", "validation*", "normalization*", "variation_engine*", "dashboard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

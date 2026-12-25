@@ -1,0 +1,31 @@
+{
+  "policy_id": "UHC-BAR-001",
+  "policy_title": "Bariatric Surgery (Commercial)",
+  "policy_topic": "bariatric_surgery",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/UHC-BAR-001.html",
+  "source_type": "benchmark_fixture",
+  "doc_format": "html",
+  "content_file": "UHC-BAR-001.html",
+  "metadata": {
+    "fixture_schema_ground_truth": {
+      "cpt_hcpcs_codes": [
+        "43644",
+        "43645",
+        "43775"
+      ],
+      "icd10_diagnosis_codes": [
+        "E66.01",
+        "Z68.41",
+        "Z68.35"
+      ],
+      "coverage_decision": "covered_with_criteria",
+      "prior_auth_required": true,
+      "frequency_limits": "One primary bariatric procedure per lifetime unless documented mechanical complication.",
+      "modifier_rules": null,
+      "bundling_notes": "Do not bill 43644 and 43775 on the same encounter.",
+      "clinical_criteria_summary": "Covered for adults with BMI >= 40 or BMI >= 35 with serious comorbidity after 6 months of supervised medical weight management and behavioral evaluation.",
+      "service_description": "Laparoscopic gastric bypass and sleeve gastrectomy for severe obesity."
+    }
+  }
+}
